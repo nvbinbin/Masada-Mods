@@ -2,12 +2,28 @@
 
 Windows 版 **Masada Playtest** 的 Mod 下载与投稿仓库。当前适配 Steam Build `27304004`。
 
+> [!WARNING]
+> **建议暂缓启用 NIYE MasadaCore 及依赖它的五个模块。** [共享前置的 DLL](https://www.virustotal.com/gui/file/167a8db87dccca7c413e6f9dc2efaa7b14fe7f605142cab1f650c73158000c25/detection) 有一条 Cynet 恶意判定。宇宙行商和我要进货的独立 DLL 也各有一条 Cynet 告警。原因待复核。首次安装默认停用，升级会保留原开关。
+>
+> [管理器 v1.5.5 主程序](https://www.virustotal.com/gui/file/62baaefd14305803bc63bc7447a740584943c5cfc39f530d04a00bce3528561b/detection) 有两条恶意判定，建议暂缓安装或升级。[查看检测记录和适用版本](#文件扫描)
+
 **[浏览并下载 Mod](仓库清单.md)**　·　[下载管理器](https://github.com/nvbinbin/Masada-Mod-Manager/releases/latest)　·　[全部版本](https://github.com/nvbinbin/Masada-Mods/releases)　·　[投稿指南](CONTRIBUTING.md)
 
-> [!WARNING]
-> **建议暂不启用宇宙行商、自律、周围仓库、该死的空间站和我要进货。** 这五款 Mod 的 DLL 各有一条 Cynet 恶意判定，原因尚未确认。首次安装默认停用，已启用的模块可在「我的 Mod」中停用。
->
-> [7 份 DLL 报告](#dll-扫描报告) · [23 个 Lua 文件的报告](#lua-扫描报告) · [管理器菜单与 UE4SS](#管理器菜单与-ue4ss)
+## [r21 更新](https://github.com/nvbinbin/Masada-Mods/releases/tag/mods-27304004-r21)
+
+### 该死的空间站 2.0.0
+
+右键小队里的船卡，点「巡航进附近空港」，游戏会根据**点击按钮时该船的实际位置**，寻找 100 公里内最近的空间站。船在菜单打开期间飞进范围也能找到站。在太空中右键，仍按打开菜单时的位置查找。停靠条件沿用游戏原有规则。
+
+### NIYE MasadaCore 1.0.0
+
+**周围仓库、小队工业、自律、舰队任务、该死的空间站** 同步升级到 2.0.0。五个功能包只含 Lua，各自可选装，共用一份带 DLL 的前置。前置单独启用不会给舰船下命令。宇宙行商和我要进货仍然独立。其余 10 个安装包及 CN NVCX 订阅不变。
+
+- **管理器更新**　1.5.5 起支持新前置。退出游戏，在「我的 Mod」选择要更新的模块，核对前置、原开关和 DLL 提示。已受管理的旧 DLL 随对应模块升级移除。1.5.1 至 1.5.4 保留原生版清单，1.5.0 仍可获取基础五件套。
+- **手动更新**　先将要升级的旧模块目录完整移到 Mods 外备份，再分别放入前置和新的功能目录。保留个人设置，避免把旧 DLL 一起复制回来。
+- **编写新 Mod**　[Lua SDK、读取舰队和选中船的示例](docs/NIYEMasadaCore.md) · [LuaLS 类型提示](docs/NIYEMasadaCore.d.lua)
+
+[共享前置](https://github.com/nvbinbin/Masada-Mods/releases/download/mods-27304004-r21/NIYEMasadaCore-1.0.0-b27304004.zip) · [该死的空间站 2.0.0](https://github.com/nvbinbin/Masada-Mods/releases/download/mods-27304004-r21/MasadaDamnStation-2.0.0-b27304004.zip) · [全部 16 个包与校验值](仓库清单.md)
 
 ## [r20 更新](https://github.com/nvbinbin/Masada-Mods/releases/tag/mods-27304004-r20)
 
@@ -136,16 +152,28 @@ Windows 版 **Masada Playtest** 的 Mod 下载与投稿仓库。当前适配 Ste
 | **舰船装配** | 查看舰船数据和本船货舱。可独立收放两栏，在货舱与槽位间拖拽换装。 |
 | **舰船提示汉化** | 悬停查看耐久、抗性、航行等属性的实际影响，示例随舰船更新。[查看示例](#舰船提示汉化-010) |
 | **势力界面优化** | 在势力页调整涂装，切换 31 种船型并拖动旋转预览。[查看操作](#势力界面优化-100) |
+| **NIYE MasadaCore** | 周围仓库、小队工业、自律、该死的空间站和舰队任务 2.0.0 的共享前置。[Lua 开发指南](docs/NIYEMasadaCore.md) |
 | **周围仓库** | 在「货舱」→「附近的货物」中搜索附近己方舰船的货物。将物品拖到本船空槽装配，或拖到货舱移动一堆。可按物品或筛选结果一键转入本船。 |
 | **小队工业** | 按 <kbd>F8</kbd> 或点击「舰队」→「舰船」→「小队命令」，安排造船、制造、拆解、研究和研读。查看材料缺口，点击「最大」按当前可造数量下单。[多船同时生产](#小队工业-105) · [管理订单和选船](#小队工业-104) |
 | **自律** | 在舰队页设置自动加油、紧急避险、自动护航和战场撤离。[自动加油](#自律-111) · [战斗规则](https://github.com/nvbinbin/Masada-Mods/blob/mods-27304004-r11/README.md#r11-更新)。 |
-| **该死的空间站** | 选中舰船，在空间站附近右键，点击「巡航进附近空港」。即使点中其他船，也会寻找右键位置 100 km 内最近的空间站并按原版规则停靠。 |
+| **该死的空间站** | 点击「巡航进附近空港」，在 100 公里内找最近的空间站。右键船卡按该船实时位置查找，太空右键按打开菜单时的位置查找。 |
 | **舰队任务** | 选中舰船，右键目标，在「舰队任务」中选择采集或警戒。编队巡航抵达后，采集任务放飞全部可出航的舰载机，矿机采矿、战机跟随。警戒任务放飞战机并切换为主动接敌。 |
 | **我要进货** | 空间站市场显示自然补货倒计时。点「立即进货」，花 1 点和 1 万信用点，5 游戏秒后到货。每站共享 4 点，每 5 游戏分钟恢复 1 点。支持单机，联机需服务端与所有玩家启用同版。 |
 | **宇宙行商** | 在「声望」查看关系。选中有商店标记的货船，可买到蓝图、整舰、炮塔或模块。[查看来访与交易规则](#宇宙行商-110) |
 | **联机画面** | 改善多倍速联机时的画面流畅度。游戏倍速由服务器决定。 |
 
 ## 文件扫描
+
+**r21 · 2026 年 12 月 16 日**　本机 Microsoft Defender 扫描前置和五个新版功能包的 ZIP 与解压文件时未发现威胁。下列两份 VirusTotal 报告按解压后的文件逐个匹配。五个新版功能包共 25 份 Lua 脚本，本次未另行送检脚本。
+
+| 文件 | 恶意判定 | 未检出 | 失败 | 不支持 |
+| --- | --- | ---: | ---: | ---: |
+| [NIYE MasadaCore 1.0.0 · main.dll](https://www.virustotal.com/gui/file/167a8db87dccca7c413e6f9dc2efaa7b14fe7f605142cab1f650c73158000c25/detection) | 1/65 · Cynet | 64 | 1 | 3 |
+| [管理器 1.5.5 · MasadaModManager.exe](https://www.virustotal.com/gui/file/62baaefd14305803bc63bc7447a740584943c5cfc39f530d04a00bce3528561b/detection) | 2/66 · APEX、Trapmine | 64 | 0 | 3 |
+
+Core DLL 的 SHA-256 为 `167a8db87dccca7c413e6f9dc2efaa7b14fe7f605142cab1f650c73158000c25`。Cynet 返回 `Malicious (score: 100)`，Zillya 分析失败。管理器结果见[文件核对](https://github.com/nvbinbin/Masada-Mod-Manager#文件核对)。这些告警的原因尚未确认。
+
+### 以往版本
 
 r19 新增「舰船装配」，仅包含 3 个 Lua 脚本，无 DLL。本机 Microsoft Defender 扫描本次 ZIP 和解压文件时未发现威胁。未向 VirusTotal 提交新文件。
 
@@ -163,6 +191,8 @@ r15 新增的「势力界面优化」包含 6 个 Lua 脚本，无 DLL。2026 �
 
 ### DLL 扫描报告
 
+下表保留 7 个独立 DLL 的历史报告。只有宇宙行商和我要进货在 r21 中仍使用表中的 DLL。其余五行对应 1.x，升级到 2.0.0 后请看上方共享前置的报告。
+
 逐一统计各包内的 `dlls/main.dll`。分母只计给出判定的引擎，每个 DLL 另有 3 个引擎不支持该类型，周围仓库有 1 个超时。
 
 | Mod | 版本 | 恶意判定 | SHA-256 前 12 位 | VirusTotal |
@@ -179,7 +209,7 @@ r15 新增的「势力界面优化」包含 6 个 Lua 脚本，无 DLL。2026 �
 
 ### Lua 扫描报告
 
-下表只列出 SHA-256 与原报告一致的 23 个脚本。自律 1.1.1 仅有 `fleet.lua`、`hangars.lua` 与此前的报告匹配，小队工业 1.0.5 仅有 `catalog.lua` 匹配。[旧版扫描记录](https://github.com/nvbinbin/Masada-Mods/blob/mods-27304004-r16/README.md#lua-扫描报告)保留在 r16。未检出不保证安全。
+下表是 1.x 及更早版本中 23 个脚本的历史记录，核对时请以完整文件指纹为准。自律 1.1.1 仅有 `fleet.lua`、`hangars.lua` 与此前的报告匹配，小队工业 1.0.5 仅有 `catalog.lua` 匹配。[旧版扫描记录](https://github.com/nvbinbin/Masada-Mods/blob/mods-27304004-r16/README.md#lua-扫描报告)保留在 r16。未检出不保证安全。
 
 <details>
 <summary>展开查看 23 个 Lua 文件的报告</summary>
@@ -199,7 +229,7 @@ r15 新增的「势力界面优化」包含 6 个 Lua 脚本，无 DLL。2026 �
 
 ### 管理器菜单与 UE4SS
 
-**管理器 v1.5.4 主程序有两条告警，建议暂缓升级。** [查看 EXE 检测结果](https://github.com/nvbinbin/Masada-Mod-Manager/releases/tag/v1.5.4)。下方统计只涵盖菜单脚本和运行库中的 DLL、Lua 文件。
+旧版管理器 v1.5.4 主程序有两条告警。 [查看 EXE 检测结果](https://github.com/nvbinbin/Masada-Mod-Manager/releases/tag/v1.5.4)。下方统计只涵盖菜单脚本和运行库中的 DLL、Lua 文件。
 
 <details>
 <summary>展开查看游戏内菜单、UE4SS 运行库及原包附带脚本的 15 份报告</summary>
@@ -236,11 +266,11 @@ Mod 检测结果只涵盖列出的 DLL 和 Lua 文件，不含整个 ZIP 或 PAK
 
 [Masada Mod 管理器](https://github.com/nvbinbin/Masada-Mod-Manager#readme) 标准版内嵌官方 **UE4SS 4.0.0**，使用脚本和原生模块时无需另行下载。资源包由游戏直接加载。
 
-1. 退出游戏，运行管理器（v1.5.1 或更高版本），确认游戏目录。
+1. 先核对上方告警。退出游戏，运行管理器并确认游戏目录。需要共享前置的模块使用 v1.5.5 或更高版本。
 2. 打开「在线 Mod」，点击「检查 Mod 更新」，选择需要的 Mod 并点击「安装」。
 3. 在「我的 Mod」中调整资源包的开关和优先级，修改后点击「应用更改」。脚本和原生模块首次安装后默认停用，确认来源可信后再单独启用。
 
-可在「在线 Mod」中检查更新。资源包可一键更新，原生模块需逐项确认。管理器 1.5.4 还可在「我的 Mod」选中条目后直接更新。
+可在「在线 Mod」中检查更新。资源包可一键更新，原生模块需逐项确认。管理器 1.5.4 起还可在「我的 Mod」选中条目后直接更新。
 
 ### 加入 CN NVCX
 
@@ -253,8 +283,8 @@ Mod 检测结果只涵盖列出的 DLL 和 Lua 文件，不含整个 ZIP 或 PAK
 <details>
 <summary>使用管理器离线安装</summary>
 
-1. 从[最新发布页](https://github.com/nvbinbin/Masada-Mods/releases/latest)下载 `catalog.json`，从[仓库清单](仓库清单.md)下载需要的 Mod ZIP，保留原文件名，放在同一文件夹内。
-2. 在「在线 Mod」中打开下载源菜单，选择「本地签名包」，再选中 `catalog.json`。管理器校验通过后即可安装。
+1. 从[最新发布页](https://github.com/nvbinbin/Masada-Mods/releases/latest)下载 `catalog-core.json`，从[仓库清单](仓库清单.md)下载需要的 Mod ZIP 和前置 ZIP，保留原文件名，放在同一文件夹内。
+2. 在「在线 Mod」中打开下载源菜单，选择「本地签名包」，再选中 `catalog-core.json`。管理器校验通过后即可安装。旧管理器 1.5.1 至 1.5.4 使用 `catalog.json`，只能看到这五款的 1.x 版本。
 
 </details>
 
@@ -294,9 +324,15 @@ Mod 检测结果只涵盖列出的 DLL 和 Lua 文件，不含整个 ZIP 或 PAK
 
 将 ZIP 内的 `MasadaFactionPreview` 文件夹完整复制到 `Binaries\Win64\ue4ss\Mods`。确认来源可信后，在 `MasadaFactionPreview` 下创建空文件 `enabled.txt`，与 `Scripts` 文件夹同级。仅在客户端安装。
 
-**周围仓库、小队工业、自律、该死的空间站、舰队任务、我要进货和宇宙行商**
+**NIYE MasadaCore 和五个功能包**
 
-将 ZIP 内的 `MasadaCargo`、`MasadaSquad`、`MasadaAutonomy`、`MasadaDamnStation`、`MasadaFleet`、`MasadaRestock` 或 `MasadaBlueprintMerchant` 文件夹完整复制到 `Binaries\Win64\ue4ss\Mods`。确认来源可信后，在对应模块文件夹内新建空文件 `enabled.txt`。这七项含 DLL，不能通过纯 Lua 脚本入口导入。请先查看上方告警和报告。宇宙行商联机需全员同版，「我要进货」沿用 r10 协议，勿与 r9 混用。
+1. 先核对[检测记录](#文件扫描)。若装过 1.x，把本次升级的各模块目录完整移到 `Mods` 外备份，避免残留旧 DLL。
+2. 将 `NIYEMasadaCore` 完整放入 `Binaries\Win64\ue4ss\Mods`，再按需放入 `MasadaCargo`、`MasadaSquad`、`MasadaAutonomy`、`MasadaDamnStation` 和 `MasadaFleet`。它们与前置同级。
+3. 只有确认来源可信后，才在前置和要启用的功能目录里分别创建空文件 `enabled.txt`。使用 `mods.txt` 管理的玩家请核对其中的开关。未启用前置时，依赖它的脚本会停止加载。
+
+**我要进货和宇宙行商**
+
+两者各自含 DLL，均有未解决的告警。若需手动管理，对应目录为 `Binaries\Win64\ue4ss\Mods` 下的 `MasadaRestock` 和 `MasadaBlueprintMerchant`。开关文件为各自目录内的 `enabled.txt`。联机需服务端与全部玩家使用同版。「我要进货」沿用 r10 协议，勿与 r9 混用。
 
 **MasadaTempo**
 
