@@ -3,11 +3,28 @@
 Windows 版 **Masada Playtest** 的 Mod 下载与投稿仓库。当前适配 Steam Build `27304004`。
 
 > [!WARNING]
-> **建议暂缓启用 NIYE MasadaCore 及依赖它的五个模块。** [共享前置的 DLL](https://www.virustotal.com/gui/file/167a8db87dccca7c413e6f9dc2efaa7b14fe7f605142cab1f650c73158000c25/detection) 有一条 Cynet 恶意判定。宇宙行商和我要进货的独立 DLL 也各有一条 Cynet 告警。原因待复核。首次安装默认停用，升级会保留原开关。
+> **Core 1.1.0 的 DLL 已更换。** 本机 Defender 未检出威胁，新文件尚无已核实的 VirusTotal 报告。旧版 Core 1.0.0、宇宙行商和我要进货的 DLL 各有一条 Cynet 告警，原因待复核。首次安装默认停用，升级会保留原开关。
 >
 > [管理器 v1.5.5 主程序](https://www.virustotal.com/gui/file/62baaefd14305803bc63bc7447a740584943c5cfc39f530d04a00bce3528561b/detection) 有两条恶意判定，建议暂缓安装或升级。[查看检测记录和适用版本](#文件扫描)
 
 **[浏览并下载 Mod](仓库清单.md)**　·　[下载管理器](https://github.com/nvbinbin/Masada-Mod-Manager/releases/latest)　·　[全部版本](https://github.com/nvbinbin/Masada-Mods/releases)　·　[投稿指南](CONTRIBUTING.md)
+
+## [r22 更新](https://github.com/nvbinbin/Masada-Mods/releases/tag/mods-27304004-r22)
+
+### 信息留存 1.0.0
+
+雷达识别过的舰船退到识别范围外时，只要信号还在，标记和总览就保留关系颜色、舰名、舰级和势力，最多 **10 个游戏分钟**。暂停不计时，倍速会加快计时。
+
+- 信号消失立即清除。目标再以黄点出现时，仍显示「未识别信号」。
+- 重新识别后，下次离开识别范围会重新计时。雷达范围和指令判定沿用游戏原有规则。
+
+### NIYE MasadaCore 1.1.0
+
+信息留存只含 Lua，需同时启用前置 1.1.0。只升级前置不会打开信息留存。已有五个功能包无需更新，CN NVCX 订阅不变。仅客户端安装。
+
+退出游戏，在管理器 1.5.5 或以上版本的「在线 Mod」中检查更新，安装并启用「信息留存」，按提示一并升级前置。**用过独立测试版**的玩家请先将旧 `MasadaRadarMemory` 目录完整移出 `Mods`，避免残留 DLL。首次公开版与旧测试版均标为 1.0.0。
+
+[信息留存](https://github.com/nvbinbin/Masada-Mods/releases/download/mods-27304004-r22/MasadaRadarMemory-1.0.0-b27304004.zip) · [共享前置](https://github.com/nvbinbin/Masada-Mods/releases/download/mods-27304004-r22/NIYEMasadaCore-1.1.0-b27304004.zip) · [全部 17 个包与校验值](仓库清单.md) · [Lua SDK](docs/NIYEMasadaCore.md)
 
 ## [r21 更新](https://github.com/nvbinbin/Masada-Mods/releases/tag/mods-27304004-r21)
 
@@ -23,7 +40,7 @@ Windows 版 **Masada Playtest** 的 Mod 下载与投稿仓库。当前适配 Ste
 - **手动更新**　先将要升级的旧模块目录完整移到 Mods 外备份，再分别放入前置和新的功能目录。保留个人设置，避免把旧 DLL 一起复制回来。
 - **编写新 Mod**　[Lua SDK、读取舰队和选中船的示例](docs/NIYEMasadaCore.md) · [LuaLS 类型提示](docs/NIYEMasadaCore.d.lua)
 
-[共享前置](https://github.com/nvbinbin/Masada-Mods/releases/download/mods-27304004-r21/NIYEMasadaCore-1.0.0-b27304004.zip) · [该死的空间站 2.0.0](https://github.com/nvbinbin/Masada-Mods/releases/download/mods-27304004-r21/MasadaDamnStation-2.0.0-b27304004.zip) · [全部 16 个包与校验值](仓库清单.md)
+[共享前置](https://github.com/nvbinbin/Masada-Mods/releases/download/mods-27304004-r21/NIYEMasadaCore-1.0.0-b27304004.zip) · [该死的空间站 2.0.0](https://github.com/nvbinbin/Masada-Mods/releases/download/mods-27304004-r21/MasadaDamnStation-2.0.0-b27304004.zip) · [r21 的 16 个包与校验值](https://github.com/nvbinbin/Masada-Mods/blob/mods-27304004-r21/仓库清单.md)
 
 ## [r20 更新](https://github.com/nvbinbin/Masada-Mods/releases/tag/mods-27304004-r20)
 
@@ -152,7 +169,8 @@ Windows 版 **Masada Playtest** 的 Mod 下载与投稿仓库。当前适配 Ste
 | **舰船装配** | 查看舰船数据和本船货舱。可独立收放两栏，在货舱与槽位间拖拽换装。 |
 | **舰船提示汉化** | 悬停查看耐久、抗性、航行等属性的实际影响，示例随舰船更新。[查看示例](#舰船提示汉化-010) |
 | **势力界面优化** | 在势力页调整涂装，切换 31 种船型并拖动旋转预览。[查看操作](#势力界面优化-100) |
-| **NIYE MasadaCore** | 周围仓库、小队工业、自律、该死的空间站和舰队任务 2.0.0 的共享前置。[Lua 开发指南](docs/NIYEMasadaCore.md) |
+| **信息留存** | 离开识别范围后，信号仍在就保留关系颜色和舰船身份，最多 10 个游戏分钟。 |
+| **NIYE MasadaCore** | 信息留存 1.0.0 与周围仓库、小队工业、自律、该死的空间站、舰队任务 2.0.0 共用的前置。[Lua 开发指南](docs/NIYEMasadaCore.md) |
 | **周围仓库** | 在「货舱」→「附近的货物」中搜索附近己方舰船的货物。将物品拖到本船空槽装配，或拖到货舱移动一堆。可按物品或筛选结果一键转入本船。 |
 | **小队工业** | 按 <kbd>F8</kbd> 或点击「舰队」→「舰船」→「小队命令」，安排造船、制造、拆解、研究和研读。查看材料缺口，点击「最大」按当前可造数量下单。[多船同时生产](#小队工业-105) · [管理订单和选船](#小队工业-104) |
 | **自律** | 在舰队页设置自动加油、紧急避险、自动护航和战场撤离。[自动加油](#自律-111) · [战斗规则](https://github.com/nvbinbin/Masada-Mods/blob/mods-27304004-r11/README.md#r11-更新)。 |
@@ -163,6 +181,10 @@ Windows 版 **Masada Playtest** 的 Mod 下载与投稿仓库。当前适配 Ste
 | **联机画面** | 改善多倍速联机时的画面流畅度。游戏倍速由服务器决定。 |
 
 ## 文件扫描
+
+**r22 · 2026 年 12 月 17 日**　本机 Microsoft Defender 扫描了 Core 1.1.0、信息留存 1.0.0 的 ZIP 和解压文件，未检出威胁。该结果仅对应本次扫描。信息留存只含一份 Lua 脚本。新版 Core 的 `main.dll` 暂无已核实的 VirusTotal 报告，旧版 1.0.0 的告警只对应旧文件。
+
+Core 1.1.0 的 DLL SHA-256 为 `5a2b8a782d001854e087328f3a910e36016d6371d80458124fc5bb3dc467a545`。
 
 **r21 · 2026 年 12 月 16 日**　本机 Microsoft Defender 扫描前置和五个新版功能包的 ZIP 与解压文件时未发现威胁。下列两份 VirusTotal 报告按解压后的文件逐个匹配。五个新版功能包共 25 份 Lua 脚本，本次未另行送检脚本。
 
@@ -191,7 +213,7 @@ r15 新增的「势力界面优化」包含 6 个 Lua 脚本，无 DLL。2026 �
 
 ### DLL 扫描报告
 
-下表保留 7 个独立 DLL 的历史报告。只有宇宙行商和我要进货在 r21 中仍使用表中的 DLL。其余五行对应 1.x，升级到 2.0.0 后请看上方共享前置的报告。
+下表保留 7 个独立 DLL 的历史报告。只有宇宙行商和我要进货在 r22 中仍使用表中的 DLL。其余五行对应 1.x，升级到 2.0.0 后请看上方共享前置的报告。
 
 逐一统计各包内的 `dlls/main.dll`。分母只计给出判定的引擎，每个 DLL 另有 3 个引擎不支持该类型，周围仓库有 1 个超时。
 
@@ -260,7 +282,7 @@ r15 新增的「势力界面优化」包含 6 个 Lua 脚本，无 DLL。2026 �
 
 **如何核对**　在解压后的 Mod 目录中用 PowerShell 运行 `Get-FileHash .\Scripts\main.lua -Algorithm SHA256`，将路径换成要检查的文件，再与报告中的完整 SHA-256 比对。
 
-Mod 检测结果只涵盖列出的 DLL 和 Lua 文件，不含整个 ZIP 或 PAK。未检出不保证安全。超时、失败和不支持均不计入未检出。
+VirusTotal 报告只涵盖列出的 DLL 和 Lua 文件，不含整个 ZIP 或 PAK。未检出不保证安全。超时、失败和不支持均不计入未检出。
 
 ## 安装与更新
 
@@ -284,7 +306,7 @@ Mod 检测结果只涵盖列出的 DLL 和 Lua 文件，不含整个 ZIP 或 PAK
 <summary>使用管理器离线安装</summary>
 
 1. 从[最新发布页](https://github.com/nvbinbin/Masada-Mods/releases/latest)下载 `catalog-core.json`，从[仓库清单](仓库清单.md)下载需要的 Mod ZIP 和前置 ZIP，保留原文件名，放在同一文件夹内。
-2. 在「在线 Mod」中打开下载源菜单，选择「本地签名包」，再选中 `catalog-core.json`。管理器校验通过后即可安装。旧管理器 1.5.1 至 1.5.4 使用 `catalog.json`，只能看到这五款的 1.x 版本。
+2. 在「在线 Mod」中打开下载源菜单，选择「本地签名包」，再选中 `catalog-core.json`。管理器校验通过后即可安装。旧管理器 1.5.1 至 1.5.4 使用 `catalog.json`，仅能获取原五款的 1.x 版本，不含信息留存。
 
 </details>
 
@@ -324,10 +346,10 @@ Mod 检测结果只涵盖列出的 DLL 和 Lua 文件，不含整个 ZIP 或 PAK
 
 将 ZIP 内的 `MasadaFactionPreview` 文件夹完整复制到 `Binaries\Win64\ue4ss\Mods`。确认来源可信后，在 `MasadaFactionPreview` 下创建空文件 `enabled.txt`，与 `Scripts` 文件夹同级。仅在客户端安装。
 
-**NIYE MasadaCore 和五个功能包**
+**NIYE MasadaCore 和六个功能包**
 
-1. 先核对[检测记录](#文件扫描)。若装过 1.x，把本次升级的各模块目录完整移到 `Mods` 外备份，避免残留旧 DLL。
-2. 将 `NIYEMasadaCore` 完整放入 `Binaries\Win64\ue4ss\Mods`，再按需放入 `MasadaCargo`、`MasadaSquad`、`MasadaAutonomy`、`MasadaDamnStation` 和 `MasadaFleet`。它们与前置同级。
+1. 先核对[检测记录](#文件扫描)。若装过带独立 DLL 的旧版，把本次升级的各模块目录完整移到 `Mods` 外备份，避免残留旧 DLL。
+2. 将 `NIYEMasadaCore` 完整放入 `Binaries\Win64\ue4ss\Mods`，再按需放入 `MasadaCargo`、`MasadaSquad`、`MasadaAutonomy`、`MasadaDamnStation`、`MasadaFleet` 和 `MasadaRadarMemory`。它们与前置同级。
 3. 只有确认来源可信后，才在前置和要启用的功能目录里分别创建空文件 `enabled.txt`。使用 `mods.txt` 管理的玩家请核对其中的开关。未启用前置时，依赖它的脚本会停止加载。
 
 **我要进货和宇宙行商**

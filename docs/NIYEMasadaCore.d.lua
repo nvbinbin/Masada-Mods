@@ -1,6 +1,6 @@
 ---@meta
 -- 仅供 LuaLS。不要复制进 Mod 的 Scripts 或在游戏内执行。
----@alias NIYEDomain "Fleet"|"Autonomy"|"Industry"|"Cargo"|"Station"
+---@alias NIYEDomain "Fleet"|"Autonomy"|"Industry"|"Cargo"|"Station"|"Radar"
 
 ---@class NIYEPoint
 ---@field x number
@@ -168,6 +168,9 @@
 ---@field Style fun(gs: userdata,pawn: userdata,menu: userdata,index: integer,button: userdata): string
 ---@field Prepare fun(gs: userdata,pawn: userdata,menu: userdata,origin: NIYEStationOrigin): string
 
+---@class NIYERadar
+---@field SetRetention fun(gameSeconds: integer): boolean, string? 1.1.0 起。保留原版信号上已识别的身份，传 0 清空并停用
+
 ---@class NIYEApi
 ---@field Version string 前置版本
 ---@field Build string 游戏构建号
@@ -177,4 +180,5 @@
 ---@field Industry NIYEIndustry
 ---@field Cargo NIYECargo
 ---@field Station NIYEStation
+---@field Radar NIYERadar
 NIYEMasadaCore = {}
