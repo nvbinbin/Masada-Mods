@@ -9,6 +9,14 @@ Windows 版 **Masada Playtest** 的 Mod 下载与投稿仓库。当前适配 Ste
 
 **[浏览并下载 Mod](仓库清单.md)**　·　[下载管理器](https://github.com/nvbinbin/Masada-Mod-Manager/releases/latest)　·　[全部版本](https://github.com/nvbinbin/Masada-Mods/releases)　·　[投稿指南](CONTRIBUTING.md)
 
+## [地图舰影 0.1.1](https://github.com/nvbinbin/Masada-Mods/releases/tag/mods-27496805-r29)
+
+拉远地图时，舰船缩略图和数量文字逐渐缩小，远景自动隐藏，拉近后恢复。可用原版过滤器单独关闭船图，保留定位标记。
+
+打开地图，点左下角 **≡**，选择齿轮下方的图层图标，在「接触目标」第三行右侧切换 **飞船图标**（汉化包中为「舰船图标」）。保留「飞船」选项即可继续看舰船位置。手动关闭船图后，拉近地图也会保持隐藏。
+
+仅客户端使用，需要 UE4SS 4.0.0，无需 NIYE MasadaCore。退出游戏，在[管理器 1.5.9](https://github.com/nvbinbin/Masada-Mod-Manager/releases/tag/v1.5.9)的「在线 Mod」中选择「最新兼容版」，安装「地图舰影」，再到「我的 Mod」启用。
+
 ## [r28 更新 · Masada 2.0.0](https://github.com/nvbinbin/Masada-Mods/releases/tag/mods-27496805-r28)
 
 ### 快照传输与增量重连 0.3.2
