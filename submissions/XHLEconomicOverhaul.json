@@ -2,14 +2,14 @@
   "Id": "XHLEconomicOverhaul",
   "Title": "XHL经济大修",
   "Author": "XHLAples",
-  "Description": "重制矿石、模块、炮塔、燃料、可部署物、蓝图与舰船价格；燃料堆叠统一为10并加入压缩修正；赏金信用点按方案A连续分段上调。",
+  "Description": "重制矿石、模块、炮塔、燃料、可部署物、蓝图与舰船价格；燃料堆叠统一为10并加入压缩修正；赏金信用点按方案A连续分段上调（14张表120行）；适配 Build 27496805。",
   "Type": "pak",
   "AppId": "2735530",
-  "Build": "27304004",
-  "Version": "1.1.0",
-  "Download": "https://github.com/XHLAples/Masada-XHLEconomicOverhaul/releases/download/v1.1.0/XHLEconomicOverhaul-1.1.0-b27304004.zip",
-  "Sha256": "d6c7a135892e61676e904b1008f6ee4d85133db4fbb74625025656debaad683b",
-  "SourceRepository": "https://github.com/XHLAples/Masada-XHLEconomicOverhaul/tree/v1.1.0",
-  "License": "允许 Masada-Mods 仓库重新打包、托管和分发，请注明作者 XHLAples；内嵌中文名称与说明数据表来自 nvbinbin 的 ItemNamesZH 1.1.0 与 DescrZH 1.1.0（r17），按其仓库授权使用",
-  "Testing": "内容：单容器 49 个包（30 张物品表、5 张舰船表、11 张赏金表），更新 244 行物品/蓝图、31 艘舰船、67 行赏金；三种燃料最大堆叠统一为 10 并加入压缩修正（1370/4632/20046）。单机与联机：改变 ItemData、ShipData 与 DT_Squads_*/DT_Encampments_Sulaki，改变经济数据表；联机需服务端与所有玩家使用相同版本。依赖与冲突：无依赖；需排在 DescrZH、ItemNamesZH 之上；与修改相同数据表的其它资源包冲突。测试：retoc verify 通过；Masada Mod Manager PackInspector 校验投稿 ZIP 通过（ContainerId=ade2a5dc376c2f21，50 个资源，无警告）；CUE4Parse 回读 528 项检查 0 不匹配。已知问题：旧存档站点市场的 StationItemPrice 缓存可能延迟生效；实机新档长流程体验尚在进行中。"
+  "Build": "27496805",
+  "Version": "1.2.0",
+  "Download": "https://github.com/XHLAples/Masada-XHLEconomicOverhaul/releases/download/v1.2.0/XHLEconomicOverhaul-1.2.0-b27496805.zip",
+  "Sha256": "155714a044d0aaba3d968de033517e5b4edd805351ca1c0371d81d9919178291",
+  "SourceRepository": "https://github.com/XHLAples/Masada-XHLEconomicOverhaul/tree/v1.2.0",
+  "License": "允许 Masada-Mods 仓库重新打包、托管和分发，请注明作者 XHLAples；内嵌中文名称与说明数据表来自 nvbinbin 的 ItemNamesZH 1.2.0 与 DescrZH 1.2.0（Build 27496805），按其仓库授权使用",
+  "Testing": "内容：单容器 52 个包（30 张物品表、5 张舰船表、14 张赏金表），更新 244 行物品/蓝图、31 艘舰船、120 行赏金；三种燃料最大堆叠统一为 10 并加入压缩修正（1370/4632/20046）。单机与联机：改变 ItemData、ShipData 与 DT_Squads_*/DT_Encampments_Sulaki，改变经济数据表；联机需服务端与所有玩家使用相同版本。依赖与冲突：无依赖；需排在 DescrZH、ItemNamesZH 之上；与修改相同数据表的其它资源包冲突。测试：retoc verify 通过；Masada Mod Manager PackInspector 校验投稿 ZIP 通过（ContainerId=ade2a5dc376c2f21，53 个资源，无警告）；CUE4Parse 回读 635 项检查 0 不匹配；数值规则与 1.1.0 一致，赏金覆盖新版 14 张表 120 行。已知问题：旧存档站点市场的 StationItemPrice 缓存可能延迟生效；新版 Crewmen 货架物品暂无独立 ItemData 行，本包未修改；实机新档长流程体验尚在进行中。"
 }
