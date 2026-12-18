@@ -1,13 +1,24 @@
 # Masada Mods
 
-Windows 版 **Masada Playtest** 的 Mod 下载与投稿仓库。当前适配 Steam Build `27496805`。
+Windows 版 **Masada Playtest** 的 Mod 下载与投稿仓库。当前适配 Steam Build `27504736`。
 
 > [!WARNING]
-> **Core 1.1.1 适用于 Build 27496805。** 本机 Defender 未检出威胁，新文件尚无已核实的 VirusTotal 报告。旧版 Core 1.0.0、宇宙行商和我要进货的 DLL 各有一条 Cynet 告警，原因待复核。首次安装默认停用，升级会保留原开关。
+> **Core 1.1.2 适用于 Build 27504736。** 本机 Defender 未检出威胁，新文件尚无已核实的 VirusTotal 报告。旧版 Core 1.0.0、宇宙行商和我要进货的 DLL 各有一条 Cynet 告警，原因待复核。首次安装默认停用，升级会保留原开关。
 >
 > [管理器 v1.5.5 主程序](https://www.virustotal.com/gui/file/62baaefd14305803bc63bc7447a740584943c5cfc39f530d04a00bce3528561b/detection) 有两条恶意判定，建议暂缓安装或升级。[查看检测记录和适用版本](#文件扫描)
 
 **[浏览并下载 Mod](仓库清单.md)**　·　[下载管理器](https://github.com/nvbinbin/Masada-Mod-Manager/releases/latest)　·　[全部版本](https://github.com/nvbinbin/Masada-Mods/releases)　·　[投稿指南](CONTRIBUTING.md)
+
+## [r33 · 全部 21 个 Mod 适配 Build 27504736](https://github.com/nvbinbin/Masada-Mods/releases/tag/mods-27504736-r33)
+
+退出游戏并备份存档。先更新[管理器 1.5.11](https://github.com/nvbinbin/Masada-Mod-Manager/releases/tag/v1.5.11)，在「在线 Mod」选择 **最新兼容版**。使用共享前置时，先更新 NIYE MasadaCore，再更新需要它的模块。旧版下载仍保留。
+
+- 简体中文重校版补齐 29 条文本。只用汉化和立绘时无需安装 UE4SS。
+- 舰船装配适配新版货舱，搜索和排序单独一行。切船后数据和货舱随目标切换。
+- 使用我要进货、宇宙行商或空间站联盟联机时，主机和所有玩家都要启用对应的相同版本。增量重连由主机和需要加速的玩家启用，首次加入会完整同步。
+- CN NVCX 订阅未切换。联机前先核对主机版本。本次文件已通过本机 Microsoft Defender 扫描，暂无本版 VirusTotal 报告。
+
+### 过往更新
 
 ## [r32 · 七个 Mod 适配 Build 27496805](https://github.com/nvbinbin/Masada-Mods/releases/tag/mods-27496805-r32)
 
