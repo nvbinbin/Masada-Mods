@@ -9,6 +9,16 @@ Windows 版 **Masada Playtest** 的 Mod 下载与投稿仓库。当前适配 Ste
 
 **[浏览并下载 Mod](仓库清单.md)**　·　[下载管理器](https://github.com/nvbinbin/Masada-Mod-Manager/releases/latest)　·　[全部版本](https://github.com/nvbinbin/Masada-Mods/releases)　·　[投稿指南](CONTRIBUTING.md)
 
+## [r27 更新 · 空间站停靠、舰队任务和信息留存](https://github.com/nvbinbin/Masada-Mods/releases/tag/mods-27496805-r27)
+
+三个扩展沿用原有界面。退出游戏，在管理器 1.5.8 或更新版本的「在线 Mod」检查更新。先更新并启用 [NIYE MasadaCore 1.1.1](https://github.com/nvbinbin/Masada-Mods/releases/download/mods-27496805-r26/NIYEMasadaCore-1.1.1-b27496805.zip)，再到「我的 Mod」启用需要的扩展。
+
+- **该死的空间站 2.0.1**　右键小队船卡，点「巡航进附近空港」时按这艘船的当前位置找最近的站。右键太空时按打开菜单时的位置查找，范围均为 100 km。
+- **舰队任务 2.0.1**　选中舰船，右键目标打开「舰队任务」，选择采集或警戒。编队抵达后执行相应任务。
+- **信息留存 1.0.1**　已识别舰船离开雷达后，身份与关系颜色最多保留 10 个游戏分钟。信号消失立即清除。
+
+手动安装沿用下方 r26 的方法，在 `mods.txt` 中把 `NIYEMasadaCore : 1` 放在扩展前，再按需添加 `MasadaDamnStation : 1`、`MasadaFleet : 1` 或 `MasadaRadarMemory : 1`。用过旧版独立 DLL 时，先把对应模组目录完整移出 `Mods` 备份。
+
 ## [r26 更新 · Core 与舰船提示](https://github.com/nvbinbin/Masada-Mods/releases/tag/mods-27496805-r26)
 
 退出游戏，先更新至[管理器 1.5.8](https://github.com/nvbinbin/Masada-Mod-Manager/releases/tag/v1.5.8)，在「在线 Mod」检查更新。首次安装后在「我的 Mod」启用。
@@ -33,7 +43,7 @@ MinorVersion = 8
 
 游戏使用 UE 5.9，UE4SS 4.0.0 的默认配置无法加载。上述 5.8 兼容设置只验证过此 Build。切回旧版时请恢复备份。只停用 Tempo 仍会启动 UE4SS。
 
-**联机**　CN NVCX 订阅仍为 Build `27304004`。新版请使用本机适配包，勿混用旧版双表。
+**联机**　「同步服务器」订阅仍为 Build `27304004`。使用 Build `27496805` 时请选择「最新兼容版」，将介绍补全和道具与蓝图名称一起更新至 1.2.0，名称包优先。
 
 ## 旧版记录 · Build 27304004
 
@@ -255,6 +265,8 @@ MinorVersion = 8
 | **联机画面** | 改善多倍速联机时的画面流畅度。游戏倍速由服务器决定。 |
 
 ## 文件扫描
+
+**r27 · 2026 年 12 月 18 日**　本机 Microsoft Defender 扫描了该死的空间站、舰队任务和信息留存的 3 个 ZIP 与包内 6 个 Lua 脚本，未检出威胁。本批未新增 DLL。共享前置沿用 r26。
 
 **r26 · 2026 年 12 月 18 日**　本机 Microsoft Defender 扫描了 Core 1.1.1、舰船提示汉化 0.1.1 的 ZIP 和解压文件，未检出威胁。未向 VirusTotal 提交新文件。新版 Core 的 `main.dll` SHA-256 为 `f959859c90c5b0800513ab6b90439a2b58002e39a29e2c8fb8ff44f40a7df316`。舰船提示汉化只含四个 Lua 脚本。
 
