@@ -3,11 +3,20 @@
 Windows 版 **Masada Playtest** 的 Mod 下载与投稿仓库。当前适配 Steam Build `27496805`。
 
 > [!WARNING]
-> **Core 1.1.0 的 DLL 已更换。** 本机 Defender 未检出威胁，新文件尚无已核实的 VirusTotal 报告。旧版 Core 1.0.0、宇宙行商和我要进货的 DLL 各有一条 Cynet 告警，原因待复核。首次安装默认停用，升级会保留原开关。
+> **Core 1.1.1 适用于 Build 27496805。** 本机 Defender 未检出威胁，新文件尚无已核实的 VirusTotal 报告。旧版 Core 1.0.0、宇宙行商和我要进货的 DLL 各有一条 Cynet 告警，原因待复核。首次安装默认停用，升级会保留原开关。
 >
 > [管理器 v1.5.5 主程序](https://www.virustotal.com/gui/file/62baaefd14305803bc63bc7447a740584943c5cfc39f530d04a00bce3528561b/detection) 有两条恶意判定，建议暂缓安装或升级。[查看检测记录和适用版本](#文件扫描)
 
 **[浏览并下载 Mod](仓库清单.md)**　·　[下载管理器](https://github.com/nvbinbin/Masada-Mod-Manager/releases/latest)　·　[全部版本](https://github.com/nvbinbin/Masada-Mods/releases)　·　[投稿指南](CONTRIBUTING.md)
+
+## [r26 更新 · Core 与舰船提示](https://github.com/nvbinbin/Masada-Mods/releases/tag/mods-27496805-r26)
+
+退出游戏，先更新至[管理器 1.5.8](https://github.com/nvbinbin/Masada-Mod-Manager/releases/tag/v1.5.8)，在「在线 Mod」检查更新。首次安装后在「我的 Mod」启用。
+
+- **舰船提示汉化 0.1.1**　独立的纯 Lua 模组，不依赖 Core。游戏语言选择简体中文，悬停查看舰船属性、小队归属和三个造舰选项的说明。更换舰船时数值同步变化。
+- **NIYE MasadaCore 1.1.1**　共享前置，单独启用不会自动操船。安装前请先停用不兼容的旧扩展，只启用与游戏版本匹配的功能包。
+
+手动安装请按下方 r25 的说明配置 UE4SS 4.0.0。将各 ZIP 中的模组文件夹解压到 `Windows/Masada/Binaries/Win64/ue4ss/Mods/`，在 `mods.txt` 中按需要添加 `MasadaShipTips : 1` 或 `NIYEMasadaCore : 1`。旧版目录请先移出并备份。
 
 ## [r25 更新 · Build 27496805](https://github.com/nvbinbin/Masada-Mods/releases/tag/mods-27496805-r25)
 
@@ -28,7 +37,7 @@ MinorVersion = 8
 
 ## 旧版记录 · Build 27304004
 
-以下功能介绍和检测记录按发布时的版本保留。旧版 Core、脚本及原生扩展尚未在新版上架。[旧版 19 个包与校验值](https://github.com/nvbinbin/Masada-Mods/blob/mods-27304004-r24/仓库清单.md)
+以下功能介绍和检测记录按发布时的版本保留。新版可用项目以[当前清单](仓库清单.md)为准，请勿混用两个 Build 的扩展。[旧版 19 个包与校验值](https://github.com/nvbinbin/Masada-Mods/blob/mods-27304004-r24/仓库清单.md)
 
 ## [r24 更新](https://github.com/nvbinbin/Masada-Mods/releases/tag/mods-27304004-r24)
 
@@ -246,6 +255,8 @@ MinorVersion = 8
 | **联机画面** | 改善多倍速联机时的画面流畅度。游戏倍速由服务器决定。 |
 
 ## 文件扫描
+
+**r26 · 2026 年 12 月 18 日**　本机 Microsoft Defender 扫描了 Core 1.1.1、舰船提示汉化 0.1.1 的 ZIP 和解压文件，未检出威胁。未向 VirusTotal 提交新文件。新版 Core 的 `main.dll` SHA-256 为 `f959859c90c5b0800513ab6b90439a2b58002e39a29e2c8fb8ff44f40a7df316`。舰船提示汉化只含四个 Lua 脚本。
 
 **r24 · 2026 年 12 月 17 日**　本机 Microsoft Defender 扫描快照传输与增量重连 0.3.1 的 ZIP 和解压文件，未检出威胁。本次未向 VirusTotal 送检。主 DLL 静态链接了 Zstandard 1.5.7，许可随 `Scripts/main.lua` 提供。`main.dll` 的 SHA-256 为 `61401c7310428ad721516b8065bcd109cd56c0829d305826801851fdd09541f6`。
 
