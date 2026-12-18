@@ -9,6 +9,12 @@ Windows 版 **Masada Playtest** 的 Mod 下载与投稿仓库。当前适配 Ste
 
 **[浏览并下载 Mod](仓库清单.md)**　·　[下载管理器](https://github.com/nvbinbin/Masada-Mod-Manager/releases/latest)　·　[全部版本](https://github.com/nvbinbin/Masada-Mods/releases)　·　[投稿指南](CONTRIBUTING.md)
 
+## [一键悬赏 1.0.0](https://github.com/nvbinbin/Masada-Mods/releases/tag/mods-27496805-r31)
+
+在空间站「悬赏」页点击排序框左侧的 **全部追踪**，即可追踪本站所有重点通缉和普通通缉目标。无需展开分组或滚动列表，已追踪的目标和当前选择都会保留。打开「日志 → 悬赏」查看结果。
+
+仅客户端安装。退出游戏，在[管理器 1.5.9](https://github.com/nvbinbin/Masada-Mod-Manager/releases/tag/v1.5.9)的「在线 Mod」选择「最新兼容版」，先启用 [NIYE MasadaCore 1.1.1](https://github.com/nvbinbin/Masada-Mods/releases/download/mods-27496805-r26/NIYEMasadaCore-1.1.1-b27496805.zip)，再启用[一键悬赏](https://github.com/nvbinbin/Masada-Mods/releases/download/mods-27496805-r31/MasadaBounty-1.0.0-b27496805.zip)。若已导入同名本地测试包，请先停用并移除本地副本。
+
 ## [小队工业 2.1.0](https://github.com/nvbinbin/Masada-Mods/releases/tag/mods-27496805-r30)
 
 按 <kbd>F8</kbd>，或从「舰队 → 舰船」工具栏、单船「工业」页打开小队工业。在舰队页切换小队时，面板会跟着切换，已有订单仍由原小队执行。收起后继续调度。
