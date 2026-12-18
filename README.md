@@ -9,6 +9,27 @@ Windows 版 **Masada Playtest** 的 Mod 下载与投稿仓库。当前适配 Ste
 
 **[浏览并下载 Mod](仓库清单.md)**　·　[下载管理器](https://github.com/nvbinbin/Masada-Mod-Manager/releases/latest)　·　[全部版本](https://github.com/nvbinbin/Masada-Mods/releases)　·　[投稿指南](CONTRIBUTING.md)
 
+## [r32 · 七个 Mod 适配 Build 27496805](https://github.com/nvbinbin/Masada-Mods/releases/tag/mods-27496805-r32)
+
+退出游戏，在「在线 Mod」选择 **最新兼容版**，检查更新后按需安装。在「我的 Mod」核对运行环境和开关。旧 Build 的版本仍可下载。
+
+| 仅客户端 | 用法 |
+| --- | --- |
+| 舰船装配 1.2.0 | 从装配窗标题栏收放数据和货舱。分组、搜索与排序分行显示，窗口较窄时两栏上下排列。 |
+| 周围仓库 2.0.1 | 在「附近的货物」标题栏点「按船查看」或「周围仓库」，切换原版列表和汇总视图。 |
+| 自律 2.0.1 | 在「舰队 → 舰船」工具栏打开设置。返舰前按新版航母容量检查机位。 |
+| 势力界面优化 1.0.1 | 在势力页右下角切换 31 种舰型，拖动预览涂装。 |
+
+周围仓库和自律需要 [NIYE MasadaCore 1.1.1](https://github.com/nvbinbin/Masada-Mods/releases/download/mods-27496805-r26/NIYEMasadaCore-1.1.1-b27496805.zip)。
+
+| 双端皆需 | 用法 |
+| --- | --- |
+| 我要进货 1.0.3 | 在市场左侧分类下方查看补货倒计时和进货点，点击「立即进货」加急。 |
+| 宇宙行商 1.1.1 | 更新商船与护航舰型。点击标记选中商船，从焦点卡旁的「商店」进入，在 10 km 内交易。 |
+| 空间站联盟 0.1.1（测试版） | 在空间站「外交」右侧打开「联盟」，存取物资和舰船。联机仅支持独立舰队。 |
+
+这三项含 DLL，升级前请备份存档。联机时，服务器和所有玩家都要启用对应的相同版本。新文件通过本机 Defender 扫描，暂无对应的 VirusTotal 报告。[旧版检测记录](#文件扫描)
+
 ## [一键悬赏 1.0.0](https://github.com/nvbinbin/Masada-Mods/releases/tag/mods-27496805-r31)
 
 在空间站「悬赏」页点击排序框左侧的 **全部追踪**，即可追踪本站所有重点通缉和普通通缉目标。无需展开分组或滚动列表，已追踪的目标和当前选择都会保留。打开「日志 → 悬赏」查看结果。
