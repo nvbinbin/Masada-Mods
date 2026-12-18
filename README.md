@@ -1,6 +1,6 @@
 # Masada Mods
 
-Windows 版 **Masada Playtest** 的 Mod 下载与投稿仓库。当前适配 Steam Build `27304004`。
+Windows 版 **Masada Playtest** 的 Mod 下载与投稿仓库。当前适配 Steam Build `27496805`。
 
 > [!WARNING]
 > **Core 1.1.0 的 DLL 已更换。** 本机 Defender 未检出威胁，新文件尚无已核实的 VirusTotal 报告。旧版 Core 1.0.0、宇宙行商和我要进货的 DLL 各有一条 Cynet 告警，原因待复核。首次安装默认停用，升级会保留原开关。
@@ -8,6 +8,27 @@ Windows 版 **Masada Playtest** 的 Mod 下载与投稿仓库。当前适配 Ste
 > [管理器 v1.5.5 主程序](https://www.virustotal.com/gui/file/62baaefd14305803bc63bc7447a740584943c5cfc39f530d04a00bce3528561b/detection) 有两条恶意判定，建议暂缓安装或升级。[查看检测记录和适用版本](#文件扫描)
 
 **[浏览并下载 Mod](仓库清单.md)**　·　[下载管理器](https://github.com/nvbinbin/Masada-Mod-Manager/releases/latest)　·　[全部版本](https://github.com/nvbinbin/Masada-Mods/releases)　·　[投稿指南](CONTRIBUTING.md)
+
+## [r25 更新 · Build 27496805](https://github.com/nvbinbin/Masada-Mods/releases/tag/mods-27496805-r25)
+
+**只装汉化和立绘**　退出游戏，备份存档。在「在线 Mod」检查更新，选择简体中文重校版、介绍补全、道具与蓝图名称和舰长立绘。介绍与名称请一起更新至 1.2.0，名称包优先。四个资源包无需 UE4SS。主汉化覆盖 3,266 条文本，16 张立绘和头像沿用旧版。
+
+**使用 MasadaTempo 0.1.1**　先移出旧版 Core 和其他不兼容扩展，升级到[管理器 1.5.8](https://github.com/nvbinbin/Masada-Mod-Manager/releases/tag/v1.5.8)，再安装或更新时间开关。只升级管理器程序不会改动现有的游戏文件。请保留个人 `Tempo.ini`。
+
+手动安装或使用管理器 1.5.7 及更早版本时，请在启动游戏前备份 `Windows/Masada/Binaries/Win64/ue4ss/UE4SS-settings.ini`，将原有 `[EngineVersionOverride]` 下的两行改为
+
+```ini
+MajorVersion = 5
+MinorVersion = 8
+```
+
+游戏使用 UE 5.9，UE4SS 4.0.0 的默认配置无法加载。上述 5.8 兼容设置只验证过此 Build。切回旧版时请恢复备份。只停用 Tempo 仍会启动 UE4SS。
+
+**联机**　CN NVCX 订阅仍为 Build `27304004`。新版请使用本机适配包，勿混用旧版双表。
+
+## 旧版记录 · Build 27304004
+
+以下功能介绍和检测记录按发布时的版本保留。旧版 Core、脚本及原生扩展尚未在新版上架。[旧版 19 个包与校验值](https://github.com/nvbinbin/Masada-Mods/blob/mods-27304004-r24/仓库清单.md)
 
 ## [r24 更新](https://github.com/nvbinbin/Masada-Mods/releases/tag/mods-27304004-r24)
 
@@ -25,7 +46,7 @@ Windows 版 **Masada Playtest** 的 Mod 下载与投稿仓库。当前适配 Ste
 
 本机隔离验证覆盖同档重启、自动保存后重启。未验证公网 Steam，实际节省量取决于世界变化。本次未更改 CN NVCX 订阅或正式服。
 
-[下载快照传输与增量重连](https://github.com/nvbinbin/Masada-Mods/releases/download/mods-27304004-r24/MasadaDelta-0.3.1-b27304004.zip) · [全部 19 个包与校验值](仓库清单.md) · [文件扫描](#文件扫描)
+[下载快照传输与增量重连](https://github.com/nvbinbin/Masada-Mods/releases/download/mods-27304004-r24/MasadaDelta-0.3.1-b27304004.zip) · [旧版 19 个包与校验值](https://github.com/nvbinbin/Masada-Mods/blob/mods-27304004-r24/仓库清单.md) · [文件扫描](#文件扫描)
 
 ## [r23 更新](https://github.com/nvbinbin/Masada-Mods/releases/tag/mods-27304004-r23)
 
@@ -202,7 +223,7 @@ Windows 版 **Masada Playtest** 的 Mod 下载与投稿仓库。当前适配 Ste
 
 [单独下载小队工业 1.0.4](https://github.com/nvbinbin/Masada-Mods/releases/download/mods-27304004-r13/MasadaSquad-1.0.4-b27304004.zip) · 其余 11 个包和 CN NVCX 订阅不变。
 
-## 功能一览
+## 旧版功能一览
 
 | 功能 | 说明 |
 | --- | --- |
@@ -344,7 +365,7 @@ VirusTotal 报告只涵盖列出的 DLL 和 Lua 文件，不含整个 ZIP 或 PA
 
 ### 加入 CN NVCX
 
-打开「在线 Mod」→「同步服务器」。当前只需启用 **介绍补全** 和 **道具与蓝图名称**，「宇宙行商」等改变世界模拟的模块需要全员配套。服务器未启用时，请在加入前停用。
+仅限订阅匹配的游戏版本。打开「在线 Mod」→「同步服务器」，按清单启用 **介绍补全** 和 **道具与蓝图名称**，「宇宙行商」等改变世界模拟的模块需要全员配套。服务器未启用时，请在加入前停用。
 
 自行配置时，请使用同一批次的两个资源包，确保「道具与蓝图名称」的优先级高于「介绍补全」。
 
