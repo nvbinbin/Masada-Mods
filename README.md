@@ -9,6 +9,19 @@ Windows 版 **Masada Playtest** 的 Mod 下载与投稿仓库。当前适配 Ste
 
 **[浏览并下载 Mod](仓库清单.md)**　·　[下载管理器](https://github.com/nvbinbin/Masada-Mod-Manager/releases/latest)　·　[全部版本](https://github.com/nvbinbin/Masada-Mods/releases)　·　[投稿指南](CONTRIBUTING.md)
 
+## [r28 更新 · Masada 2.0.0](https://github.com/nvbinbin/Masada-Mods/releases/tag/mods-27496805-r28)
+
+### 快照传输与增量重连 0.3.2
+
+**测试版，适用 Build 27496805。** 主机和想加速的玩家都启用 0.3.2 后，首次进服全量同步，重连时优先只传变化。主机重启后继续同一存档也能复用缓存。单端启用沿用原版同步。每台主机同时只加速一个连接。
+
+1. 退出游戏或服务器。在[管理器 1.5.9](https://github.com/nvbinbin/Masada-Mod-Manager/releases/tag/v1.5.9)的「在线 Mod」中检查更新，选择「最新兼容版」，安装或更新「快照传输与增量重连」。首次安装默认停用，在「我的 Mod」核对 DLL 提示后启用。
+2. 手动安装时，先按下方 r25 说明配置 UE4SS 4.0.0。把手动安装的旧目录移到 `Mods` 外备份，将[新版 ZIP](https://github.com/nvbinbin/Masada-Mods/releases/download/mods-27496805-r28/MasadaDelta-0.3.2-b27496805.zip)中的 `MasadaDelta` 文件夹解压到 `Windows/Masada/Binaries/Win64/ue4ss/Mods/`，在 `mods.txt` 中启用 `MasadaDelta : 1`。无需 NIYE MasadaCore。
+
+**缓存与日志**　升级后首次进服重新全量同步。新缓存位于 `%LOCALAPPDATA%\MasadaDelta\27496805-v1`，旧缓存可以保留。主机上限 512 MiB，客户端上限 128 MiB，按容量清理。缓存含完整世界数据，请勿随日志分享。主机续档时保留原 Windows 用户、存档槽和缓存。日志中的 `mode=delta` 表示本次使用了增量同步。
+
+本机隔离联机测试中，同服重连的快照传输量减少 59.6%，保存新进度并重启后减少 49.0%。实际效果随世界变化，尚未验证公网 Steam 联机。本次未改动 CN NVCX 正式服或订阅。[文件扫描记录](#文件扫描)
+
 ## [r27 更新 · 空间站停靠、舰队任务和信息留存](https://github.com/nvbinbin/Masada-Mods/releases/tag/mods-27496805-r27)
 
 三个扩展沿用原有界面。退出游戏，在管理器 1.5.8 或更新版本的「在线 Mod」检查更新。先更新并启用 [NIYE MasadaCore 1.1.1](https://github.com/nvbinbin/Masada-Mods/releases/download/mods-27496805-r26/NIYEMasadaCore-1.1.1-b27496805.zip)，再到「我的 Mod」启用需要的扩展。
@@ -265,6 +278,8 @@ MinorVersion = 8
 | **联机画面** | 改善多倍速联机时的画面流畅度。游戏倍速由服务器决定。 |
 
 ## 文件扫描
+
+**r28 · 2026 年 12 月 18 日**　本机 Microsoft Defender 扫描快照传输与增量重连 0.3.2 的 ZIP、DLL 和 Lua，未检出威胁。本次未向 VirusTotal 送检。主 DLL 静态链接 Zstandard 1.5.7，许可随 `Scripts/main.lua` 提供。`main.dll` 的 SHA-256 为 `de8c5f079655c30ebd35dcec968728b6a740fd90bca33639a66f3954c6373f11`。
 
 **r27 · 2026 年 12 月 18 日**　本机 Microsoft Defender 扫描了该死的空间站、舰队任务和信息留存的 3 个 ZIP 与包内 6 个 Lua 脚本，未检出威胁。本批未新增 DLL。共享前置沿用 r26。
 
