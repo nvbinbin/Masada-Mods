@@ -1,13 +1,24 @@
 # Masada Mods
 
-Windows 版 **Masada Playtest** 的 Mod 下载与投稿仓库。当前适配 Steam Build `27504736`。
+Windows 版 **Masada Playtest** 的 Mod 下载与投稿仓库。当前适配 Steam Build `27527022`。
 
 > [!WARNING]
-> **Core 1.1.2 适用于 Build 27504736。** 本机 Defender 未检出威胁，新文件尚无已核实的 VirusTotal 报告。旧版 Core 1.0.0、宇宙行商和我要进货的 DLL 各有一条 Cynet 告警，原因待复核。首次安装默认停用，升级会保留原开关。
+> **Core 1.1.3 适用于 Build 27527022。** 本机 Defender 未检出威胁，新文件尚无已核实的 VirusTotal 报告。旧版 Core 1.0.0、宇宙行商和我要进货的 DLL 各有一条 Cynet 告警，原因待复核。首次安装默认停用，升级会保留原开关。
 >
 > [管理器 v1.5.5 主程序](https://www.virustotal.com/gui/file/62baaefd14305803bc63bc7447a740584943c5cfc39f530d04a00bce3528561b/detection) 有两条恶意判定，建议暂缓安装或升级。[查看检测记录和适用版本](#文件扫描)
 
 **[浏览并下载 Mod](仓库清单.md)**　·　[下载管理器](https://github.com/nvbinbin/Masada-Mod-Manager/releases/latest)　·　[全部版本](https://github.com/nvbinbin/Masada-Mods/releases)　·　[投稿指南](CONTRIBUTING.md)
+
+## [r34 · 全部 21 个 Mod 适配 Build 27527022](https://github.com/nvbinbin/Masada-Mods/releases/tag/mods-27527022-r34)
+
+退出游戏并备份存档，先更新[管理器 1.5.13](https://github.com/nvbinbin/Masada-Mod-Manager/releases/tag/v1.5.13)。在「在线 Mod」选择 **最新兼容版**，再到「我的 Mod」点击 **一键更新**，核对版本和开关。
+
+- 简体中文重校版补齐 22 条译文。仅使用汉化和立绘时无需 UE4SS。
+- 共享前置升级到 1.1.3，请同步更新依赖它的七个扩展。
+- 联机时，主机和玩家请按约定启用同版的时间开关、空间站联盟、我要进货和宇宙行商。增量重连需要双方启用，更新后首次加入传输完整快照。
+- 「同步服务器」仍指向旧版 27304004。使用 27527022 时请选择「最新兼容版」。
+
+### 过往更新
 
 ## [r33 · 全部 21 个 Mod 适配 Build 27504736](https://github.com/nvbinbin/Masada-Mods/releases/tag/mods-27504736-r33)
 
@@ -17,8 +28,6 @@ Windows 版 **Masada Playtest** 的 Mod 下载与投稿仓库。当前适配 Ste
 - 舰船装配适配新版货舱，搜索和排序单独一行。切船后数据和货舱随目标切换。
 - 使用我要进货、宇宙行商或空间站联盟联机时，主机和所有玩家都要启用对应的相同版本。增量重连由主机和需要加速的玩家启用，首次加入会完整同步。
 - CN NVCX 订阅未切换。联机前先核对主机版本。本次文件已通过本机 Microsoft Defender 扫描，暂无本版 VirusTotal 报告。
-
-### 过往更新
 
 ## [r32 · 七个 Mod 适配 Build 27496805](https://github.com/nvbinbin/Masada-Mods/releases/tag/mods-27496805-r32)
 
@@ -334,6 +343,8 @@ MinorVersion = 8
 | **联机画面** | 改善多倍速联机时的画面流畅度。游戏倍速由服务器决定。 |
 
 ## 文件扫描
+
+**r34 · 2026 年 12 月 20 日**　本机 Microsoft Defender 扫描了 21 个 ZIP 和解压文件，未检出威胁。本次未向 VirusTotal 提交新文件。
 
 **r28 · 2026 年 12 月 18 日**　本机 Microsoft Defender 扫描快照传输与增量重连 0.3.2 的 ZIP、DLL 和 Lua，未检出威胁。本次未向 VirusTotal 送检。主 DLL 静态链接 Zstandard 1.5.7，许可随 `Scripts/main.lua` 提供。`main.dll` 的 SHA-256 为 `de8c5f079655c30ebd35dcec968728b6a740fd90bca33639a66f3954c6373f11`。
 
