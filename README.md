@@ -1,13 +1,23 @@
 # Masada Mods
 
-Windows 版 **Masada Playtest** 的 Mod 下载与投稿仓库。当前适配 Steam Build `27591072`。
+Windows 版 **Masada Playtest** 的 Mod 下载与投稿仓库。当前适配 Steam Build `27614347`。
 
 > [!WARNING]
-> **Core 1.1.4 适用于 Build 27591072。** 本机 Defender 未检出威胁，新文件尚无已核实的 VirusTotal 报告。旧版 Core 1.0.0、宇宙行商和我要进货的 DLL 各有一条 Cynet 告警，原因待复核。首次安装默认停用，升级会保留原开关。
+> **Core 1.1.5 适用于 Build 27614347。** 本机 Defender 未检出威胁，新文件尚无已核实的 VirusTotal 报告。旧版 Core 1.0.0、宇宙行商和我要进货的 DLL 各有一条 Cynet 告警，原因待复核。首次安装默认停用，升级会保留原开关。
 >
 > [管理器 v1.5.5 主程序](https://www.virustotal.com/gui/file/62baaefd14305803bc63bc7447a740584943c5cfc39f530d04a00bce3528561b/detection) 有两条恶意判定，建议暂缓安装或升级。[查看检测记录和适用版本](#文件扫描)
 
 **[浏览并下载 Mod](仓库清单.md)**　·　[下载管理器](https://github.com/nvbinbin/Masada-Mod-Manager/releases/latest)　·　[全部版本](https://github.com/nvbinbin/Masada-Mods/releases)　·　[投稿指南](CONTRIBUTING.md)
+
+## [r37 · 19 个 Mod 适配 Build 27614347](https://github.com/nvbinbin/Masada-Mods/releases/tag/mods-27614347-r37)
+
+退出游戏并备份存档。先停用「舰船装配」和「势力界面优化」，这两款仅适配到 [r36](https://github.com/nvbinbin/Masada-Mods/releases/tag/mods-27591072-r36)。周围仓库可独立于舰船装配使用。
+
+1. 更新[管理器 1.5.15](https://github.com/nvbinbin/Masada-Mod-Manager/releases/tag/v1.5.15)，在「在线 Mod」选择 **最新兼容版**。「同步服务器」仍指向 27304004。
+2. 在「我的 Mod」点击 **一键更新**。使用共享前置的玩家请同时更新 NIYE MasadaCore 1.1.5 和依赖它的七个扩展。
+3. 联机前核对主机启用的模组。CN NVCX 使用时间开关和增量重连，未启用空间站联盟、我要进货和宇宙行商。更新后首次加入会接收完整快照。
+
+### 过往更新
 
 ## [r36 · 全部 21 个 Mod 适配 Build 27591072](https://github.com/nvbinbin/Masada-Mods/releases/tag/mods-27591072-r36)
 
@@ -16,8 +26,6 @@ Windows 版 **Masada Playtest** 的 Mod 下载与投稿仓库。当前适配 Ste
 - 使用 NIYE MasadaCore 的玩家请将前置更新至 1.1.4，同时更新依赖它的七个扩展。
 - 联机请与主机使用同版的介绍补全、道具与蓝图名称、时间开关、空间站联盟、我要进货和宇宙行商。增量重连需双方启用同版，更新后首次加入传输完整快照。
 - 「同步服务器」仍指向 27304004。使用 27591072 时请选择「最新兼容版」。
-
-### 过往更新
 
 <a id="宇宙行商-114"></a>
 
@@ -373,6 +381,8 @@ MinorVersion = 8
 | **联机画面** | 改善多倍速联机时的画面流畅度。游戏倍速由服务器决定。 |
 
 ## 文件扫描
+
+**r37 · 2026 年 12 月 23 日**　本机 Microsoft Defender 扫描了 19 个 ZIP 和解压文件，未检出威胁。本次未向 VirusTotal 提交新文件。
 
 **r36 · 2026 年 12 月 22 日**　本机 Microsoft Defender 扫描了 21 个 ZIP 和解压文件，未检出威胁。本次未向 VirusTotal 提交新文件。
 
