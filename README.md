@@ -9,6 +9,16 @@ Windows 版 **Masada Playtest** 的 Mod 下载与投稿仓库。当前适配 Ste
 
 **[浏览并下载 Mod](仓库清单.md)**　·　[下载管理器](https://github.com/nvbinbin/Masada-Mod-Manager/releases/latest)　·　[全部版本](https://github.com/nvbinbin/Masada-Mods/releases)　·　[投稿指南](CONTRIBUTING.md)
 
+## [r38 · 快照传输与增量重连 0.3.7](https://github.com/nvbinbin/Masada-Mods/releases/tag/mods-27614347-r38)
+
+修复慢速加入时快照还在传输，却在约 45 秒后重试或返回主菜单的问题。传输有进展时最多额外等待 180 秒。正在同时进服的玩家也可能多等一会儿。
+
+退出游戏并备份存档。在[管理器 1.5.15](https://github.com/nvbinbin/Masada-Mod-Manager/releases/tag/v1.5.15)的「在线 Mod」选择「最新兼容版」，单独更新并启用[快照传输与增量重连 0.3.7](https://github.com/nvbinbin/Masada-Mods/releases/download/mods-27614347-r38/MasadaDelta-0.3.7-b27614347.zip)。Build 27614347 保留原存档和缓存即可。「同步服务器」仍指向旧 Build 27304004。
+
+主机和客户端都启用 0.3.7 才能使用加速传输。与 0.3.6 混用或仅一端启用时，走游戏原版传输。
+
+### 过往更新
+
 ## [r37 · 19 个 Mod 适配 Build 27614347](https://github.com/nvbinbin/Masada-Mods/releases/tag/mods-27614347-r37)
 
 退出游戏并备份存档。先停用「舰船装配」和「势力界面优化」，这两款仅适配到 [r36](https://github.com/nvbinbin/Masada-Mods/releases/tag/mods-27591072-r36)。周围仓库可独立于舰船装配使用。
@@ -16,8 +26,6 @@ Windows 版 **Masada Playtest** 的 Mod 下载与投稿仓库。当前适配 Ste
 1. 更新[管理器 1.5.15](https://github.com/nvbinbin/Masada-Mod-Manager/releases/tag/v1.5.15)，在「在线 Mod」选择 **最新兼容版**。「同步服务器」仍指向 27304004。
 2. 在「我的 Mod」点击 **一键更新**。使用共享前置的玩家请同时更新 NIYE MasadaCore 1.1.5 和依赖它的七个扩展。
 3. 联机前核对主机启用的模组。CN NVCX 使用时间开关和增量重连，未启用空间站联盟、我要进货和宇宙行商。更新后首次加入会接收完整快照。
-
-### 过往更新
 
 ## [r36 · 全部 21 个 Mod 适配 Build 27591072](https://github.com/nvbinbin/Masada-Mods/releases/tag/mods-27591072-r36)
 
@@ -381,6 +389,8 @@ MinorVersion = 8
 | **联机画面** | 改善多倍速联机时的画面流畅度。游戏倍速由服务器决定。 |
 
 ## 文件扫描
+
+**r38 · 2026 年 12 月 24 日**　本机 Microsoft Defender 扫描了本批 6 个 ZIP 和解压文件，未检出威胁。本次未向 VirusTotal 提交新文件。
 
 **r37 · 2026 年 12 月 23 日**　本机 Microsoft Defender 扫描了 19 个 ZIP 和解压文件，未检出威胁。本次未向 VirusTotal 提交新文件。
 
